@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "395651356236",
+    "project_id": "project-e-learning-aad3c",
+    "storage_bucket": "project-e-learning-aad3c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:395651356236:android:c485ac141a8d2cd946c6e9",
+        "android_client_info": {
+          "package_name": "com.example.pertemuan10_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyucEHcqDkfgsa1HhaldxLRJ5kNhKgWwc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
